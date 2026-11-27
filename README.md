@@ -6,6 +6,16 @@ Typed-claim extraction + a deterministic rule-based judge that compares scientif
 with built-in verification (the judge re-expressed as a logic program, an SMT theory, and proof objects)
 and cross-field discovery (re-adjudication + held-out key recovery against explicit chance rates).
 
+## At a glance
+
+- **What it is:** the code, data and locked numbers behind the Consilience paper. A language model reads papers and fills in typed claim fields. A deterministic judge compares the claims across theories. The judge was then re-expressed as a logic program and as an SMT theory, to check that it does exactly what it says.
+- **Why it matters:** comparing theories from different fields is done by hand today, by experts, over months. The output cannot be re-run or audited. This engine makes each comparison a checkable object with a receipt.
+- **Who it is for:** researchers in AI-for-science evaluation, neurosymbolic verification and theory comparison.
+- **Tested on:** the COGITATE adversarial collaboration's preregistered predictions and a second published key, with permutation nulls. Both results are below, including the one that came out below chance.
+- **Read:** the paper on [Zenodo](https://doi.org/10.5281/zenodo.23672883) and the preregistration on [OSF](https://doi.org/10.17605/OSF.IO/5N24M).
+
+Part of [The Consilience](https://theconsilience.io), a verification layer for AI-for-science. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
+
 **All headline numbers below render from one numbers-locked registry snapshot**
 (`paper/NUMBERS_LOCK.json`, sha `e9c877812c8c6897…`, 2026-10, instrument v2 / corpus v1) — the same number
 appears in the paper and in every rendered table (numbers lock).
