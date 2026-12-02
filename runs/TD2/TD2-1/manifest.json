@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/corpora/td2/albantakis_2023_iit4.pdf",
+      "path": "<REPO>/corpora/td2/albantakis_2023_iit4.pdf",
       "kind": "extraction",
       "sha256": "b6b48f6ca4b56a2f5886dc4d948cf79956830e7c94289097de163ee0d3103760"
     }

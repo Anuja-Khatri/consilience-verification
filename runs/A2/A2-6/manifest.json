@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/runs/A2/A2-1/v2_claims.json",
+      "path": "<REPO>/runs/A2/A2-1/v2_claims.json",
       "kind": "extraction",
       "sha256": "7bc1afef4175b1553bbd3fd8ee277a2a260efdf9fa7a107b8dd8e75d8bd7a532"
     },
@@ -64,7 +64,7 @@
       "sha256": null
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/results/a2_pairs.json",
+      "path": "<REPO>/results/a2_pairs.json",
       "kind": "read-only",
       "sha256": "3c8f1aeaf8b79b8dc485302cac31cb7655fe4e38197ce241468ac18a33e2a1c5"
     }

@@ -49,12 +49,12 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-demo/demo/data/claims/iit_approved.jsonl",
+      "path": "<ENGINE_ROOT>/data/claims/iit_approved.jsonl",
       "kind": "frozen-store",
       "sha256": "bf3ec903d3bc3d02e6e5fc98b9c5161d8175dbe2ae685e043eba82c0180b673e"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-demo/demo/data/claims/gnwt_approved.jsonl",
+      "path": "<ENGINE_ROOT>/data/claims/gnwt_approved.jsonl",
       "kind": "frozen-store",
       "sha256": "7231fbf20c03d19ac6c2dce3671c299fe475681bcb2204437537981cdbd09899"
     },

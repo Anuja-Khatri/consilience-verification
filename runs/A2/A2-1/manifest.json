@@ -54,17 +54,17 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/results/a2_pairs.json",
+      "path": "<REPO>/results/a2_pairs.json",
       "kind": "read-only",
       "sha256": "3c8f1aeaf8b79b8dc485302cac31cb7655fe4e38197ce241468ac18a33e2a1c5"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/results/a2_passages.json",
+      "path": "<REPO>/results/a2_passages.json",
       "kind": "read-only",
       "sha256": "6ef2324218b3a504f344b66dd494a7eb7f3467cc9496e6bb4bfb39b9d2cca5ed"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/results/instrument_v2_freeze.json",
+      "path": "<REPO>/results/instrument_v2_freeze.json",
       "kind": "read-only",
       "sha256": "36bd85ade82cf57908de5e626481e9700428ae718b815fafef9526d97f411938"
     }

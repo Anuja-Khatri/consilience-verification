@@ -49,12 +49,12 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/miu-demo/demo/demo_data.json",
+      "path": "<HOME>/miu-demo/demo/demo_data.json",
       "kind": "miu-data",
       "sha256": "8c59a4e886e1c8c492f4057a99faced6ad07c8ea9f4506f5b672570bf5f57099"
     },
     {
-      "path": "/Users/anujakhatri3/miu-demo/correspondences/_index/all_claims.json",
+      "path": "<HOME>/miu-demo/correspondences/_index/all_claims.json",
       "kind": "miu-data",
       "sha256": "2326aa9b6282e9b8bc6e59b3ccec0176a962bed275c0f5a5bda8723abf0718be"
     }

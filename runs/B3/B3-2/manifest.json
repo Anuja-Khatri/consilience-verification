@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/bench/items.json",
+      "path": "<REPO>/bench/items.json",
       "kind": "bench",
       "sha256": "64506bd4cab60db61c72758648f4609d991e645ac807a3815cdf3e4af5423b68"
     }

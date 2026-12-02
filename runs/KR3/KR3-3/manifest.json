@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/keys/elife_key.json",
+      "path": "<REPO>/keys/elife_key.json",
       "kind": "read-only",
       "sha256": "c40fc24bb14b68d997c34d0f04c5f2090357a8a25b5ae8a86f9b40deb2a1216b"
     }

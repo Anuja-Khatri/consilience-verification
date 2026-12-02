@@ -54,17 +54,17 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/runs/TD1/TD1-1/claims.json",
+      "path": "<REPO>/runs/TD1/TD1-1/claims.json",
       "kind": "extraction",
       "sha256": "6565d5ec9d8791c32d62bd81d1d0165982a66ec14cd3eaf3dd2aff96206ce294"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/runs/TD1B/TD1b-1/claims.json",
+      "path": "<REPO>/runs/TD1B/TD1b-1/claims.json",
       "kind": "extraction",
       "sha256": "22ff3c89c7b6f6af61ad97c4375d2fe0efb977ba262aed825eb33106d4cdc047"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/runs/TD2/TD2-1/claims.json",
+      "path": "<REPO>/runs/TD2/TD2-1/claims.json",
       "kind": "extraction",
       "sha256": "43330061621b7351b87e25e04b443cd9fd490dd57342291cbc55636216b5a931"
     }

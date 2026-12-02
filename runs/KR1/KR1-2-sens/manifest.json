@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/runs/KR1/KR1-2/v2_claims.json",
+      "path": "<REPO>/runs/KR1/KR1-2/v2_claims.json",
       "kind": "extraction",
       "sha256": "33549a8e4117f8c80f9245c18b784aaf0b23d4fe495376ae94e7880221b87fff"
     }

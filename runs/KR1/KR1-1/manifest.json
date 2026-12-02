@@ -49,7 +49,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-demo/demo/results/iitxgnwt_vs_cogitate.json",
+      "path": "<ENGINE_ROOT>/results/iitxgnwt_vs_cogitate.json",
       "kind": "frozen-store-import",
       "sha256": "51f416fd7c7465c519aadf32231b2889cc303343b6cfae78f9a29106d887e369"
     }

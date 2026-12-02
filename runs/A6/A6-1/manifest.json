@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/corpora/obfuscation_map.yaml",
+      "path": "<REPO>/corpora/obfuscation_map.yaml",
       "kind": "map",
       "sha256": "e873eb5e56ba81eca8e83c1f1161a2685a138669cf3666bb9963ac9267ea5a26"
     },

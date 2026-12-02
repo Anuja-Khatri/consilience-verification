@@ -54,17 +54,17 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/results/td4_items.json",
+      "path": "<REPO>/results/td4_items.json",
       "kind": "read-only",
       "sha256": "12eb0d9602e9f7c71616f606ca8796d46dc772bcb44cb3ba0df848e3a4303ad9"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/corpora/obfuscation_map.yaml",
+      "path": "<REPO>/corpora/obfuscation_map.yaml",
       "kind": "read-only",
       "sha256": "b3e2ead08d66bb9a1d0a95c0c31b13532b7b38f5ccc4dc41068dbf217e74ff58"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/corpora/obfuscation_map_b.yaml",
+      "path": "<REPO>/corpora/obfuscation_map_b.yaml",
       "kind": "read-only",
       "sha256": "044f7a2e1c27f0e5553cb5fc45ded236b553efd068dee8c10b12e1ac9f11e025"
     }

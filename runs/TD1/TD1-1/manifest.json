@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/corpora/td1/buckley_2017_fep_review.pdf",
+      "path": "<REPO>/corpora/td1/buckley_2017_fep_review.pdf",
       "kind": "extraction",
       "sha256": "44da91a454474f8aa617f281a256b0dc36ac518c543ea5f615d43040e49e069e"
     }

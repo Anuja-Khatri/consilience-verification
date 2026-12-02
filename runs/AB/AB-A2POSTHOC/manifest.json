@@ -54,12 +54,12 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-verification/runs/A2/A2-1/v2_claims.json",
+      "path": "<REPO>/runs/A2/A2-1/v2_claims.json",
       "kind": "extraction",
       "sha256": "7bc1afef4175b1553bbd3fd8ee277a2a260efdf9fa7a107b8dd8e75d8bd7a532"
     },
     {
-      "path": "/Users/anujakhatri3/consilience-verification/results/a2_comparison.json",
+      "path": "<REPO>/results/a2_comparison.json",
       "kind": "read-only",
       "sha256": "4e3f17366e991910d4cb47c86a0683742bfcae4b8bd88819c1d5844e19f8b600"
     }

@@ -54,7 +54,7 @@
   },
   "inputs": [
     {
-      "path": "/Users/anujakhatri3/consilience-demo/demo/results/intrepid_diff.json",
+      "path": "<ENGINE_ROOT>/results/intrepid_diff.json",
       "kind": "frozen-store-import",
       "sha256": "1e15c844cbd9f9802d6900774edd8132bc5a7251021cc3ff3d40f2e094ccf374"
     },
