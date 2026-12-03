@@ -15,28 +15,28 @@ The Consilience is an engine that checks whether theories from different fields 
 Part of [The Consilience](https://theconsilience.io), an independent research program on cross-field scientific discovery. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
 
 **All headline numbers below render from one numbers-locked registry snapshot**
-(`paper/NUMBERS_LOCK.json`, sha `e9c877812c8c6897…`, 2026-10, instrument v2 / corpus v1) — the same number
+(`paper/NUMBERS_LOCK.json`, sha `e9c877812c8c6897…`, 2026-10, instrument v2 / corpus v1) - the same number
 appears in every rendered table (numbers lock).
 
 ## Headline results
 
 **Agreement checks:**
 - Independent cross-check agreement **1.0**; a second independent cross-check **1.0**; machine-checked coverage **0.9842**; **0** consistency violations.
-- Statement-level contracts (OSF-preregistered, DOI 10.17605/OSF.IO/5N24M) with a re-extraction noise-floor control: the **negation headline** — explicit negation flips polarity only **0.1765** of the time (the extraction step under-propagates negation; the engine is correct given the inputs). Obfuscation control: recovery gap **0.072** with **12** de-obfuscation leaks (surface obfuscation does not blind the model to theory identity). Two-vendor reliability panel (gpt-4.1 × gemini-3.1-pro-preview): entity κ **0.525** / axis κ **0.503** / polarity PABAK **0.811**.
+- Statement-level contracts (OSF-preregistered, DOI 10.17605/OSF.IO/5N24M) with a re-extraction noise-floor control: the **negation headline** - explicit negation flips polarity only **0.1765** of the time (the extraction step under-propagates negation; the engine is correct given the inputs). Obfuscation control: recovery gap **0.072** with **12** de-obfuscation leaks (surface obfuscation does not blind the model to theory identity). Two-vendor reliability panel (gpt-4.1 × gemini-3.1-pro-preview): entity κ **0.525** / axis κ **0.503** / polarity PABAK **0.811**.
 
 **Discovery (reported with chance rates and honest negatives):**
-- Cross-field re-adjudication (A2): of pairs with a recorded prior tier, **0.8571** downgrade or withdraw under re-typing — a strict audit, not a headline win.
-- Held-out key recovery: COGITATE **2 of 3** predictions (revised) but **not significant** against a 1000-key permutation null (p = **0.075**); eLife synergistic-workspace **0 exact / 6 partial of 14** validated rows — below chance (empirical p = **0.981**, n = 1000).
+- Cross-field re-adjudication (A2): of pairs with a recorded prior tier, **0.8571** downgrade or withdraw under re-typing - a strict audit, not a headline win.
+- Held-out key recovery: COGITATE **2 of 3** predictions (revised) but **not significant** against a 1000-key permutation null (p = **0.075**); eLife synergistic-workspace **0 exact / 6 partial of 14** validated rows - below chance (empirical p = **0.981**, n = 1000).
 - Unification index (F2): rank stability τ **0.7165** (weight-sensitive, reported).
 
 ## What is here
 
-- `paper/` — the v1 write-up, its build, and `NUMBERS_LOCK.json` (the locked snapshot every number draws from).
-- `results/registry.json` + `results/registry.schema.json` — the locked metric store (247 metrics) and its store definition.
-- `docs/tables/` — the per-task tables rendered from the locked registry.
-- `docs/` — the preregistration pointer, corrections log, falsifiability audit, prediction register, and the release scope (`RELEASE.md`).
-- `runs/` — per-run manifests and hashes (local paths scrubbed).
-- `results/engine_fingerprint.json` — the frozen-engine commitment hash.
+- `paper/` - the v1 write-up, its build, and `NUMBERS_LOCK.json` (the locked snapshot every number draws from).
+- `results/registry.json` + `results/registry.schema.json` - the locked metric store (247 metrics) and its store definition.
+- `docs/tables/` - the per-task tables rendered from the locked registry.
+- `docs/` - the preregistration pointer, corrections log, falsifiability audit, prediction register, and the release scope (`RELEASE.md`).
+- `runs/` - per-run manifests and hashes (local paths scrubbed).
+- `results/engine_fingerprint.json` - the frozen-engine commitment hash.
 
 The method is **not** in this repository; see [METHOD_ACCESS.md](METHOD_ACCESS.md).
 

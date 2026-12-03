@@ -1,7 +1,7 @@
 # Method access
 
 This repository is the **results and evaluation release** of the engine behind the v1 release. It publishes
-**what was checked, why, what was found, the limits, the locked numbers and the receipts** — and withholds
+**what was checked, why, what was found, the limits, the locked numbers and the receipts** - and withholds
 the method (the "how").
 
 ## What is withheld from this public release
@@ -46,6 +46,6 @@ produced the published numbers.
 
 ## Contact
 
-Anuja Khatri — anuja@theconsilience.io
+Anuja Khatri - anuja@theconsilience.io
 
 Method details are available to reviewers and collaborators on request.
