@@ -66,6 +66,13 @@ single-class polarity (92 asserts / 3 denies); reference labels are judge-after-
 held-out keys control the prompt, not training data (the obfuscation control is the measured response);
 open-weight panel leg deferred (no key). Deeper arms are paper v2.
 
+## License
+
+Copyright (c) 2026 Anuja Khatri, all rights reserved ([LICENSE](LICENSE)). Earlier
+versions were released under their stated licences; those releases are unchanged. For
+permission, contact anuja@theconsilience.io. The method is withheld; see
+[METHOD_ACCESS.md](METHOD_ACCESS.md).
+
 ## Citation
 
 Khatri, A. (2026). *A deterministic, auditable engine for cross-theory claim comparison: cross-field
